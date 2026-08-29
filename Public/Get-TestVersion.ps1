@@ -1,5 +1,5 @@
 ﻿
 
 Function Get-TestVersion {
-  "Version de Démonstration : 1.0"
+  "Version de Démonstration : 1.1"
 }      
