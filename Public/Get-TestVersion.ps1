@@ -1,5 +1,8 @@
 ﻿
 
 Function Get-TestVersion {
-  "Version de Démonstration : 1.3"
+
+   $module = Get-Module ModuleGit_1
+
+  "Version de Démonstration :  $($module.Version)"
 }      

@@ -12,7 +12,7 @@
 RootModule = 'moduleGit_1.psm1'
 
 # Numéro de version de ce module.
-ModuleVersion = '1.3'
+ModuleVersion = '1.5'
 
 # Éditions PS prises en charge
 # CompatiblePSEditions = @()
@@ -73,6 +73,7 @@ FunctionsToExport = @(
     'Get-TestModule'
     'Get-TestVersion'
     'Get-DateActuelle' 
+	'Update-ModuleVersion'
 )
                    
 
@@ -118,3 +119,4 @@ PrivateData = @{
 } #Fin de la table PrivateData
 
 } #Fin de Manifest
+
