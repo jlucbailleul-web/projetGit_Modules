@@ -55,15 +55,29 @@ Function Update-ModuleVersion {
         Write-Host "Prochaine version : $newVersion"
         return
     }
-    
 
-    $manifest = $manifest -replace 
+    $answer = Read-Host "Confirmer la mise à jour ? (O/N)"
+
+    if ($answer -eq 'O') {
+        $manifest = $manifest -replace `
         "ModuleVersion\s*=\s*'[^']+'", `
         "ModuleVersion = '$newVersion'"
 
-    Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
+        Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
+        Write-Host "Version mise à jour : $currentVersion -> $newVersion"
+        }
+        else {
+             Write-Host "Aucune modification effectuée."
+    }
 
-    Write-Host "Version mise à jour : $currentVersion -> $newVersion"
+    
+   #$manifest = $manifest -replace 
+   #"ModuleVersion\s*=\s*'[^']+'", `
+   #"ModuleVersion = '$newVersion'"
+
+   #Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
+
+   
 }
 
 
