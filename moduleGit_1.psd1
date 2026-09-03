@@ -1,4 +1,4 @@
-﻿##
+##
 # Manifeste de module pour le module « moduleGit_1 »
 #
 # Généré par : JLB
@@ -12,7 +12,7 @@
 RootModule = 'moduleGit_1.psm1'
 
 # Numéro de version de ce module.
-ModuleVersion = '1.7'
+ModuleVersion = '1.15.3'
 
 # Éditions PS prises en charge
 # CompatiblePSEditions = @()
@@ -119,6 +119,17 @@ PrivateData = @{
 } #Fin de la table PrivateData
 
 } #Fin de Manifest
+
+
+
+
+
+
+
+
+
+
+
 
 
 

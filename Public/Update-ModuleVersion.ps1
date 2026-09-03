@@ -1,8 +1,16 @@
 
 
 Function Update-ModuleVersion {
+
+    Param(
+          [ValidateSet('Major','Minor','Patch')]
+          [string]$Type = 'Minor',
+        
+          [switch]$Preview
+    )
+
 	
-	 $manifestPath = Join-Path $PSScriptRoot '..\moduleGit_1.psd1'
+	$manifestPath = Join-Path $PSScriptRoot '..\moduleGit_1.psd1'
 
     $manifest = Get-Content $manifestPath -Raw
 
@@ -13,12 +21,43 @@ Function Update-ModuleVersion {
         ).Groups[1].Value
     )
 
-    $newVersion = [version]::new(
-        $currentVersion.Major,
-        $currentVersion.Minor + 1
-    )
+    Switch ($Type) { 
 
-    $manifest = $manifest -replace `
+        'Major' {
+            $newVersion = [version]::new(
+            $currentVersion.Major + 1,
+            0,
+            0
+            )
+                  
+        }
+        'Minor' {
+            $newVersion = [version]::new(
+            $currentVersion.Major,
+            $currentVersion.Minor + 1,
+            0
+            )
+                  
+        }
+
+        'Patch' {
+            $newVersion = [version]::new(
+            $currentVersion.Major,
+            $currentVersion.Minor,
+            $currentVersion.Build + 1
+            )
+                  
+        }
+    }
+
+    if ($Preview) {
+        Write-Host "Version actuelle : $currentVersion"
+        Write-Host "Prochaine version : $newVersion"
+        return
+    }
+    
+
+    $manifest = $manifest -replace 
         "ModuleVersion\s*=\s*'[^']+'", `
         "ModuleVersion = '$newVersion'"
 
