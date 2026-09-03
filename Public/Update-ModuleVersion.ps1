@@ -55,9 +55,13 @@ Function Update-ModuleVersion {
         Write-Host "Prochaine version : $newVersion"
         return
     }
-
+    
+    do {
     $answer = Read-Host "Confirmer la mise à jour ? (O/N)"
-
+    $answer = $answer.ToUpper()
+    }
+    While ($answer -notin @('O', 'N'))
+    
     if ($answer -eq 'O') {
         $manifest = $manifest -replace `
         "ModuleVersion\s*=\s*'[^']+'", `

@@ -519,3 +519,11 @@ le message peut être corrigé
 le SHA du commit change
 
 ancien SHA ≠ nouveau SHA
+
+[24]la boucle do { } while;
+-in / -notin;
+@('O','N');
+.ToUpper();
+la confirmation O/N;
+le test réel Patch;
+et la synchronisation disque → mémoire après Import-Module.
