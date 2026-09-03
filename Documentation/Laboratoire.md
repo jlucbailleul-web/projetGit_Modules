@@ -496,7 +496,7 @@ Nous évitons d'exécuter Update-ModuleVersion simplement parce qu'un fichier a 
 Le mode -Preview permet de vérifier une future version sans la modifier.
 
 [22] Manuel versionné
-
+q
 Le fichier :
 
 Documentation\Laboratoire.md
@@ -508,3 +508,14 @@ Il constitue le manuel vivant du laboratoire.
 Les notions importantes sont ajoutées au fur et à mesure de leur compréhension et de leur validation.
 
 Le manuel est donc lui-même soumis au versionnement Git.
+
+[23] Corriger le dernier commit avec --amend
+git commit --amend
+        ↓
+reconstruit le dernier commit
+        ↓
+le message peut être corrigé
+        ↓
+le SHA du commit change
+
+ancien SHA ≠ nouveau SHA
