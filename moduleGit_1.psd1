@@ -1,23 +1,23 @@
-##
-# Manifeste de module pour le module « moduleGit_1 »
+﻿##
+# Manifeste de module pour le module Â«Â moduleGit_1Â Â»
 #
-# Généré par : JLB
+# GÃ©nÃ©rÃ© parÂ : JLB
 #
-# Généré le : 27-08-26
+# GÃ©nÃ©rÃ© leÂ : 27-08-26
 #
 
 @{
 
-# Module de script ou fichier de module binaire associé à ce manifeste
+# Module de script ou fichier de module binaire associÃ© Ã  ce manifeste
 RootModule = 'moduleGit_1.psm1'
 
-# Numéro de version de ce module.
-ModuleVersion = '1.15.4'
+# NumÃ©ro de version de ce module.
+ModuleVersion = '1.15.5'
 
-# Éditions PS prises en charge
+# Ã‰ditions PS prises en charge
 # CompatiblePSEditions = @()
 
-# ID utilisé pour identifier de manière unique ce module
+# ID utilisÃ© pour identifier de maniÃ¨re unique ce module
 GUID = '8dbe22a7-507a-46e7-bab0-ee004d153182'
 
 # Auteur de ce module
@@ -26,49 +26,49 @@ Author = 'JLB'
 # Company or vendor of this module
 CompanyName = 'Unknown'
 
-# Déclaration de copyright pour ce module
-Copyright = '(c) 2026 JLB. Tous droits réservés.'
+# DÃ©claration de copyright pour ce module
+Copyright = '(c) 2026 JLB. Tous droits rÃ©servÃ©s.'
 
-# Description de la fonctionnalité fournie par ce module
+# Description de la fonctionnalitÃ© fournie par ce module
 # Description = ''
 
 # Version minimale du moteur Windows PowerShell requise par ce module
 # PowerShellVersion = ''
 
-# Nom de l'hôte Windows PowerShell requis par ce module
+# Nom de l'hÃ´te Windows PowerShell requis par ce module
 # PowerShellHostName = ''
 
-# Version minimale de l'hôte Windows PowerShell requise par ce module
+# Version minimale de l'hÃ´te Windows PowerShell requise par ce module
 # PowerShellHostVersion = ''
 
 # Version minimale du Microsoft .NET Framework requise par ce module. Cette configuration requise est valide uniquement pour PowerShell Desktop Edition.
 # DotNetFrameworkVersion = ''
 
-# Version minimale de l’environnement CLR (Common Language Runtime) requise par ce module. Cette configuration requise est valide uniquement pour PowerShell Desktop Edition.
+# Version minimale de lâ€™environnement CLR (Common Language Runtime) requise par ce module. Cette configuration requise est valide uniquement pour PowerShell Desktop Edition.
 # CLRVersion = ''
 
 # Architecture de processeur (None, X86, Amd64) requise par ce module
 # ProcessorArchitecture = ''
 
-# Modules qui doivent être importés dans l'environnement global préalablement à l'importation de ce module
+# Modules qui doivent Ãªtre importÃ©s dans l'environnement global prÃ©alablement Ã  l'importation de ce module
 # RequiredModules = @()
 
-# Assemblys qui doivent être chargés préalablement à l'importation de ce module
+# Assemblys qui doivent Ãªtre chargÃ©s prÃ©alablement Ã  l'importation de ce module
 # RequiredAssemblies = @()
 
-# Fichiers de script (.ps1) exécutés dans l’environnement de l’appelant préalablement à l’importation de ce module
+# Fichiers de script (.ps1) exÃ©cutÃ©s dans lâ€™environnement de lâ€™appelant prÃ©alablement Ã  lâ€™importation de ce module
 # ScriptsToProcess = @()
 
-# Fichiers de types (.ps1xml) à charger lors de l'importation de ce module
+# Fichiers de types (.ps1xml) Ã  charger lors de l'importation de ce module
 # TypesToProcess = @()
 
-# Fichiers de format (.ps1xml) à charger lors de l'importation de ce module
+# Fichiers de format (.ps1xml) Ã  charger lors de l'importation de ce module
 # FormatsToProcess = @()
 
-# Modules à importer en tant que modules imbriqués du module spécifié dans RootModule/ModuleToProcess
+# Modules Ã  importer en tant que modules imbriquÃ©s du module spÃ©cifiÃ© dans RootModule/ModuleToProcess
 # NestedModules = @()
 
-# Fonctions à exporter à partir de ce module. Pour de meilleures performances, n’utilisez pas de caractères génériques et ne supprimez pas l’entrée. Utilisez un tableau vide si vous n’avez aucune fonction à exporter.
+# Fonctions Ã  exporter Ã  partir de ce module. Pour de meilleures performances, nâ€™utilisez pas de caractÃ¨res gÃ©nÃ©riques et ne supprimez pas lâ€™entrÃ©e. Utilisez un tableau vide si vous nâ€™avez aucune fonction Ã  exporter.
 FunctionsToExport = @(
     'Get-TestModule'
     'Get-TestVersion'
@@ -77,30 +77,30 @@ FunctionsToExport = @(
 )
                    
 
-# Applets de commande à exporter à partir de ce module. Pour de meilleures performances, n’utilisez pas de caractères génériques et ne supprimez pas l’entrée. Utilisez un tableau vide si vous n’avez aucune applet de commande à exporter.
+# Applets de commande Ã  exporter Ã  partir de ce module. Pour de meilleures performances, nâ€™utilisez pas de caractÃ¨res gÃ©nÃ©riques et ne supprimez pas lâ€™entrÃ©e. Utilisez un tableau vide si vous nâ€™avez aucune applet de commande Ã  exporter.
 CmdletsToExport = @()
 
-# Variables à exporter à partir de ce module
+# Variables Ã  exporter Ã  partir de ce module
 VariablesToExport = '*'
 
-# Alias à exporter à partir de ce module. Pour de meilleures performances, n’utilisez pas de caractères génériques et ne supprimez pas l’entrée. Utilisez un tableau vide si vous n’avez aucun alias à exporter.
+# Alias Ã  exporter Ã  partir de ce module. Pour de meilleures performances, nâ€™utilisez pas de caractÃ¨res gÃ©nÃ©riques et ne supprimez pas lâ€™entrÃ©e. Utilisez un tableau vide si vous nâ€™avez aucun alias Ã  exporter.
 AliasesToExport = @()
 
-# Ressources DSC à exporter depuis ce module
+# Ressources DSC Ã  exporter depuis ce module
 # DscResourcesToExport = @()
 
-# Liste de tous les modules empaquetés avec ce module
+# Liste de tous les modules empaquetÃ©s avec ce module
 # ModuleList = @()
 
-# Liste de tous les fichiers empaquetés avec ce module
+# Liste de tous les fichiers empaquetÃ©s avec ce module
 # FileList = @()
 
-# Données privées à transmettre au module spécifié dans RootModule/ModuleToProcess. Cela peut également inclure une table de hachage PSData avec des métadonnées de modules supplémentaires utilisées par PowerShell.
+# DonnÃ©es privÃ©es Ã  transmettre au module spÃ©cifiÃ© dans RootModule/ModuleToProcess. Cela peut Ã©galement inclure une table de hachage PSData avec des mÃ©tadonnÃ©es de modules supplÃ©mentaires utilisÃ©es par PowerShell.
 PrivateData = @{
 
     PSData = @{
 
-        # Des balises ont été appliquées à ce module. Elles facilitent la découverte des modules dans les galeries en ligne.
+        # Des balises ont Ã©tÃ© appliquÃ©es Ã  ce module. Elles facilitent la dÃ©couverte des modules dans les galeries en ligne.
         # Tags = @()
 
         # URL vers la licence de ce module.
@@ -109,16 +109,17 @@ PrivateData = @{
         # URL vers le site web principal de ce projet.
         # ProjectUri = ''
 
-        # URL vers une icône représentant ce module.
+        # URL vers une icÃ´ne reprÃ©sentant ce module.
         # IconUri = ''
 
-        # Propriété ReleaseNotes de ce module
+        # PropriÃ©tÃ© ReleaseNotes de ce module
         # ReleaseNotes = ''
 
     } # Fin de la table PSData
 } #Fin de la table PrivateData
 
 } #Fin de Manifest
+
 
 
 
