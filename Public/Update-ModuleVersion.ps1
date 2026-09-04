@@ -71,14 +71,8 @@ Function Update-ModuleVersion {
         Write-Host "Version mise à jour : $currentVersion -> $newVersion" -ForegroundColor Green
         }
         else {
-             Write-Host "Aucune modification effectuée." -ForegroundColor Yellow    }
-
-    
-   #$manifest = $manifest -replace 
-   #"ModuleVersion\s*=\s*'[^']+'", `
-   #"ModuleVersion = '$newVersion'"
-
-   #Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
+             Write-Host "Aucune modification effectuée." -ForegroundColor Yellow    
+    }
 
    
 }
