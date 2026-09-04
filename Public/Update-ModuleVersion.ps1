@@ -1,4 +1,4 @@
-
+﻿
 
 Function Update-ModuleVersion {
 
@@ -68,11 +68,10 @@ Function Update-ModuleVersion {
         "ModuleVersion = '$newVersion'"
 
         Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
-        Write-Host "Version mise à jour : $currentVersion -> $newVersion"
+        Write-Host "Version mise à jour : $currentVersion -> $newVersion" -ForegroundColor Green
         }
         else {
-             Write-Host "Aucune modification effectuée."
-    }
+             Write-Host "Aucune modification effectuée." -ForegroundColor Yellow    }
 
     
    #$manifest = $manifest -replace 

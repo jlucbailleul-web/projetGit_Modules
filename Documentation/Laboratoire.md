@@ -109,6 +109,24 @@ Format-Hex .\moduleGit_1.psd1 | Select-Object -First 2
 
 Cette normalisation a permis à Git de traiter le manifeste comme un fichier texte et de produire des diffs ligne par ligne.
 
+symptôme
+  ↓
+vérification OutputEncoding
+  ↓
+lecture des octets
+  ↓
+195 160 / 195 169
+  ↓
+preuve de l'UTF-8
+  ↓
+absence du BOM
+  ↓
+sauvegarde UTF-8 with BOM
+  ↓
+nouveau test
+  ↓
+problème résolu
+
 [06] Disque et mémoire PowerShell
 
 Un fichier du module existe sur le disque, mais le module chargé possède une représentation en mémoire dans la session PowerShell.
