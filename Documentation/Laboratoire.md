@@ -545,3 +545,70 @@ ancien SHA ≠ nouveau SHA
 la confirmation O/N;
 le test réel Patch;
 et la synchronisation disque → mémoire après Import-Module.
+
+[25] Synthèse évolutive
+Synthèse des notions abordées
+PowerShell
+objets
+méthodes
+propriétés
+scope
+regex
+[version]
+do / while
+-in / -notin
+try / catch / throw
+dot-sourcing
+Modules PowerShell
+.psd1
+.psm1
+Public
+Private
+Git
+Working Tree
+Staging Area
+commit
+SHA
+parent
+tree
+blob
+diff
+amend
+Versionnement
+Major
+Minor
+Patch
+Preview
+Autres notions importantes
+encodage UTF-8 / BOM
+disque ≠ mémoire
+Fil conducteur
+
+L'objectif du laboratoire est de comprendre progressivement les relations entre ces différentes notions :
+
+PowerShell
+    ↓
+Modules
+    ↓
+Versionnement
+    ↓
+Git
+    ↓
+Historique et traçabilité
+
+Chaque notion est introduite, expérimentée, vérifiée puis intégrée au projet réel.
+
+Le principe reste :
+
+comprendre
+ 
+  ↓
+expérimenter
+   ↓
+vérifier
+   ↓
+intégrer
+   ↓
+versionner
+   ↓
+committer

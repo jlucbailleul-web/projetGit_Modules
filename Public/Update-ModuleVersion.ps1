@@ -14,14 +14,27 @@ Function Update-ModuleVersion {
 
     $manifest = Get-Content $manifestPath -Raw
 
-    $currentVersion = [version](
-        [regex]::Match(
-            $manifest,
-            "ModuleVersion\s*=\s*'([^']+)'"
-        ).Groups[1].Value
-    )
+    try {
 
-    Switch ($Type) { 
+      $match = [regex]::Match(
+      $manifest,
+      "ModuleVersion\s*=\s*'([^']+)'"
+      )
+ 
+      if (-not $match.Success) {
+         throw "Impossible de trouver ModuleVersion dans le manifeste."
+      } 
+
+      $currentVersion = [version]$match.Groups[1].Value
+
+   }
+   Catch {
+        Write-Host "Erreur : $($_.Exception.Message)" -ForegroundColor Red
+        return
+   }
+   
+
+   Switch ($Type) { 
 
         'Major' {
             $newVersion = [version]::new(
