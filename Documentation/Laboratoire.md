@@ -612,3 +612,63 @@ intégrer
 versionner
    ↓
 committer
+[26]concepts.
+
+Test-ManifestSansVersion.ps1 résume notre progression
+                 Test-ManifestSansVersion.ps1
+                           │
+             ┌─────────────┴─────────────┐
+             ▼                           ▼
+       `$PSScriptRoot`              `Join-Path`
+             │                           │
+             └─────────────┬─────────────┘
+                           ▼
+                    chemin du manifeste
+                           │
+                           ▼
+                 `-ManifestPath`
+                           │
+                           ▼
+                Update-ModuleVersion
+                           │
+              ┌────────────┴────────────┐
+              ▼                         ▼
+          -Type Patch              -Preview
+              │                         │
+              ▼                         ▼
+        calcul version             simulation
+              │
+              ▼
+        confirmation O/N
+              │
+              ▼
+          `-replace`
+              │
+              ▼
+          `Set-Content`
+              │
+              ▼
+        fichier modifié
+        
+Et derrière ce petit enchaînement, on retrouve pratiquement tout notre laboratoire :
+
+PowerShell 5.1 : syntaxe, fonctions, paramètres, variables ;
+scope / $PSScriptRoot : comprendre où s'exécute le code ;
+chemins relatifs : .\ et ..\ ;
+Join-Path : construire un chemin ;
+Get-Content -Raw : lire un fichier ;
+Regex : rechercher ModuleVersion ;
+[version] : manipuler une version comme un objet ;
+Switch : choisir Major / Minor / Patch ;
+ValidateSet : contrôler les valeurs acceptées ;
+try / catch / throw : gérer une situation anormale ;
+-Preview : séparer simulation et exécution ;
+Read-Host : demander une confirmation ;
+-replace : modifier précisément le contenu ;
+Set-Content : écrire sur le disque ;
+couleurs Write-Host : distinguer succès, annulation et erreur ;
+module PowerShell : la fonction est chargée depuis Public par le .psm1 ;
+rechargement du module : distinguer le fichier sur disque de la version chargée en mémoire ;
+tests reproductibles : ne plus dépendre uniquement d'une manipulation manuelle dans la console ;
+et finalement Git, puisque toute cette évolution devient une suite de modifications que nous pouvons observer, comparer et versionner. 
+JGalon de validation : premier test automatisé avec modification effective du manifeste.
