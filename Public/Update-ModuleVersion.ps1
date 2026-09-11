@@ -5,19 +5,18 @@ Function Update-ModuleVersion {
     Param(
           [ValidateSet('Major','Minor','Patch')]
           [string]$Type = 'Minor',
-        
+          [string]$ManifestPath = (Join-Path $PSScriptRoot '..\moduleGit_1.psd1'),
           [switch]$Preview
     )
 
 	
-	$manifestPath = Join-Path $PSScriptRoot '..\moduleGit_1.psd1'
-
-    $manifest = Get-Content $manifestPath -Raw
 
     try {
-
+      
+      $Manifest = Get-Content $ManifestPath -Raw  -ErrorAction Stop
+      
       $match = [regex]::Match(
-      $manifest,
+      $Manifest,
       "ModuleVersion\s*=\s*'([^']+)'"
       )
  
@@ -73,21 +72,20 @@ Function Update-ModuleVersion {
     $answer = Read-Host "Confirmer la mise à jour ? (O/N)"
     $answer = $answer.ToUpper()
     }
+    
     While ($answer -notin @('O', 'N'))
     
     if ($answer -eq 'O') {
-        $manifest = $manifest -replace `
+        $Manifest = $Manifest -replace `
         "ModuleVersion\s*=\s*'[^']+'", `
         "ModuleVersion = '$newVersion'"
 
-        Set-Content -Path $manifestPath -Value $manifest -Encoding UTF8
+        Set-Content -Path $ManifestPath -Value $Manifest -Encoding UTF8
         Write-Host "Version mise à jour : $currentVersion -> $newVersion" -ForegroundColor Green
         }
         else {
              Write-Host "Aucune modification effectuée." -ForegroundColor Yellow    
-    }
-
-   
+        }
 }
 
 
