@@ -672,3 +672,5 @@ rechargement du module : distinguer le fichier sur disque de la version chargée
 tests reproductibles : ne plus dépendre uniquement d'une manipulation manuelle dans la console ;
 et finalement Git, puisque toute cette évolution devient une suite de modifications que nous pouvons observer, comparer et versionner. 
 JGalon de validation : premier test automatisé avec modification effective du manifeste.
+
+[27] Modifier Laboratoire.md sans faire git add et voir changement entre le Working Tree, l'Index et le Tree commit
