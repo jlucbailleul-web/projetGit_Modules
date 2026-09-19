@@ -1,1 +1,6 @@
-﻿  Write-Host   "Test du référencement en cascade"
+﻿ 
+ param(
+      [string]$Message ="Test du référencement en cascade"
+ )
+
+ write-host $Message
