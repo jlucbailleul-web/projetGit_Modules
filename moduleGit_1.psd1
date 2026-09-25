@@ -12,7 +12,7 @@
 RootModule = 'moduleGit_1.psm1'
 
 # NumÃ©ro de version de ce module.
-ModuleVersion = '1.15.5'
+ModuleVersion = '1.15.6'
 
 # Ã‰ditions PS prises en charge
 # CompatiblePSEditions = @()
@@ -119,6 +119,7 @@ PrivateData = @{
 } #Fin de la table PrivateData
 
 } #Fin de Manifest
+
 
 
 
