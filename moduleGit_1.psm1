@@ -14,5 +14,3 @@ Get-ChildItem "$PSScriptRoot\Public\*.ps1" |
        . $_.FullName
     }  
 
-    
-

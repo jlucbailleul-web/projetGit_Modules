@@ -9,22 +9,16 @@ Function Update-ModuleVersion {
           [switch]$Preview
     )
 
+    $ModuleInfo = Get-ModuleManifestInfo -ManifestPath $ManifestPath
+    Write-Host "Version trouvée : $($ModuleInfo.ModuleVersion)"
+    Write-Host "GUID trouvé     : $($ModuleInfo.GUID)" 
 	
 
     try {
       
       $Manifest = Get-Content $ManifestPath -Raw  -ErrorAction Stop
       
-      $match = [regex]::Match(
-      $Manifest,
-      "ModuleVersion\s*=\s*'([^']+)'"
-      )
- 
-      if (-not $match.Success) {
-         throw "Impossible de trouver ModuleVersion dans le manifeste."
-      } 
-
-      $currentVersion = [version]$match.Groups[1].Value
+      $currentVersion = $ModuleInfo.ModuleVersion
 
    }
    Catch {
@@ -77,7 +71,7 @@ Function Update-ModuleVersion {
     
     if ($answer -eq 'O') {
         $Manifest = $Manifest -replace `
-        "ModuleVersion\s*=\s*'[^']+'", `
+        "ModuleVersion\s*=\s*'[^']+'", `    
         "ModuleVersion = '$newVersion'"
 
         Set-Content -Path $ManifestPath -Value $Manifest -Encoding UTF8
